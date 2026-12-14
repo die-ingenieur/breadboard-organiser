@@ -55,7 +55,7 @@ I made the casing for the drawer and partially the drawer.
 
 **1.35h**
 
-I forgot to record my progress,so yeah,
+I forgot to record my progress,so yeah, 
 
 ![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/1c691513d6e79bf9b2c41c616ba4b3feb95d8ddefd031c91d22f02fe9eba733c.png)
 What i did:
@@ -69,10 +69,10 @@ here you can see a picture of my finished product
 
 **0.83h**
 
-What i did in this work session:
+What i did in this work session: 
 - i created a place where i can store my arduino uno.
 
-- I used reference diagrams to find the positions of holes, and placed pillars on my design corresponding to
+- I used reference diagrams to find the positions of holes, and placed pillars on my design corresponding to     
     these holes which will help to secure the uno.
 
 [Timelapse](https://lookout.hackclub.com/api/media/6332c0d4-6dbc-41ef-86c1-18339e17658b/video.mp4)
