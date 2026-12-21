@@ -16,6 +16,11 @@ Messy components, i made this organiser and breadboard set up to help, with spot
 - the bread board holder also requires no further steps
 - for the power supply it is a bit more complex, you will (according to my design) need some breadboard female to male jumper cables.
   Just plug them into the power supply and use them as power supply sticks
+## why i made it
+- like many others i have too many components and no dedicated space
+## price
+where i multiplied weight of the filament x price for a spool.
+0.72kgx22.5 = $16.20
 
 Onshape link:
 
