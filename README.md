@@ -11,11 +11,16 @@ Messy components, i made this organiser and breadboard set up to help, with spot
 - a place to specifically put an arduino uno
 ## how can you make it???
 - simply just 3d print the files
+- print the scissor mechanism 4 times and combine like in the assembly.
 - the drawers and casing can be printed and then simply just place the drawers inside the case , no other steps
 - the bread board holder also requires no further steps
 - for the power supply it is a bit more complex, you will (according to my design) need some breadboard female to male jumper cables.
   Just plug them into the power supply and use them as power supply sticks
-  
+
+Onshape link:
+
+[https://cad.onshape.com/documents/c9c6863a7d219c01a9c351d4/w/a165a75a72763c22cc2b862d/e/3e19c85b2f14579c2c51c6c0?renderMode=0&uiState=6b28a4a4c8ae8c2d8a96363e](https://cad.onshape.com/documents/c9c6863a7d219c01a9c351d4/w/a165a75a72763c22cc2b862d/e/3e19c85b2f14579c2c51c6c0?renderMode=0&uiState=6b28a4a4c8ae8c2d8a96363e)
+
 The power supply in my plan:
 
 <img width="572" height="453" alt="image" src="https://github.com/user-attachments/assets/fa47e515-97f2-4f36-876c-44aa4ad58011" />
