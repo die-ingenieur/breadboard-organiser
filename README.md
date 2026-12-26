@@ -41,8 +41,9 @@ Do you have Messy components? I made this organiser and breadboard set up to hel
 
 Onshape link:
 
-[https://cad.onshape.com/documents/c9c6863a7d219c01a9c351d4/w/a165a75a72763c22cc2b862d/e/3e19c85b2f14579c2c51c6c0?renderMode=0&uiState=6b28a4a4c8ae8c2d8a96363e](https://cad.onshape.com/documents/c9c6863a7d219c01a9c351d4/w/a165a75a72763c22cc2b862d/e/3e19c85b2f14579c2c51c6c0?renderMode=0&uiState=6b28a4a4c8ae8c2d8a96363e)
+[https://cad.onshape.com/documents/c9c6863a7d219c01a9c351d4/w/a165a75a72763c22cc2b862d/e/f215e9d469e642ad099251a3
+](https://cad.onshape.com/documents/c9c6863a7d219c01a9c351d4/w/a165a75a72763c22cc2b862d/e/f215e9d469e642ad099251a3)
 
 The power supply in my plan:
 
-<img width="572" height="453" alt="image" src="https://github.com/user-attachments/assets/fa47e515-97f2-4f36-876c-44aa4ad58011" />
+<img width="373" height="253" alt="image" src="https://github.com/user-attachments/assets/fa47e515-97f2-4f36-876c-44aa4ad58011" />
