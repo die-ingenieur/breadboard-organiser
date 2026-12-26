@@ -1,5 +1,5 @@
 # breadboard-organiser
-<img width="1002" height="661" alt="Screenshot 2026-11-08 23 21 57" src="https://github.com/user-attachments/assets/1dcd931c-3947-4af5-aa5c-7778581bccb8" />
+<img width="801" height="441" alt="Screenshot 2026-11-08 23 21 57" src="https://github.com/user-attachments/assets/1dcd931c-3947-4af5-aa5c-7778581bccb8" />
 
 ## what is it?
 Do you have Messy components? I made this organiser and breadboard set up to help, with spot to space a power supply module , breadboard, components, a arduino uno R3 holder and a scissor mechanism to hold resistors for fun.
